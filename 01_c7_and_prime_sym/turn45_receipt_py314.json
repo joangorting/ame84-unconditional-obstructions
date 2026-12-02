@@ -1,0 +1,70 @@
+{
+  "ast_audit": {
+    "float_literals": 0,
+    "imports": [
+      "ast",
+      "gzip",
+      "hashlib",
+      "itertools",
+      "json",
+      "os",
+      "sys",
+      "time"
+    ],
+    "true_div_ops": 0
+  },
+  "c7_11_orbits": 60,
+  "c7_11_total_pairs": 38880,
+  "c7_20_orbits": 13,
+  "c7_20_total_planes": 3720,
+  "c7_21_anticommuting_singleton_verified": 5,
+  "c7_21_empty_coset_verified": 22,
+  "c7_21_h9_orbits": 27,
+  "c7_21_total_pairs": 19440,
+  "c7_22_valid_orbits": 0,
+  "c7_good_line_orbit_sizes": [
+    90,
+    120,
+    360
+  ],
+  "c7_good_lines_count": 570,
+  "c7_s10_branch2_orbits_verified": 73,
+  "c7_s10_exactz_macwilliams": 66,
+  "c7_s10_exactz_macwilliams_arf": 7,
+  "c7_s10_min_g0": 364,
+  "c7_s10_min_gW": 252,
+  "f8_four_elem_dep_checked": 4096,
+  "sp4_order": 720,
+  "sp4_order3_classes": [
+    [
+      40,
+      0
+    ],
+    [
+      40,
+      3
+    ]
+  ],
+  "sp4_order5_classes": [
+    [
+      144,
+      0
+    ]
+  ],
+  "sp4_order_histogram": {
+    "1": 1,
+    "2": 75,
+    "3": 80,
+    "4": 180,
+    "5": 144,
+    "6": 240
+  },
+  "status": "ALL_TURN45_ZEROFLOAT_CHECKS_PASSED",
+  "tamper_controls": {
+    "tamper1_empty_coset_rejected": true,
+    "tamper2_anticomm_pair_rejected": true,
+    "tamper3_macwilliams_cert_rejected": true,
+    "tamper4_arf_evenY_neg_rejected": true
+  },
+  "tamper_controls_passed": 4
+}

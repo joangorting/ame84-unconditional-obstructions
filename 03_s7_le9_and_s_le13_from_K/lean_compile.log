@@ -1,0 +1,15 @@
+'Turn47S7Le9AndOrder3.exists_nonzero_of_sum_sq_pos' depends on axioms: [propext]
+'Turn47S7Le9AndOrder3.commuting_triple_exists_of_projector_identity' depends on axioms: [propext, Quot.sound]
+'Turn47S7Le9AndOrder3.pairing_2x2_duality' depends on axioms: [propext]
+'Turn47S7Le9AndOrder3.omega8_xor_left' depends on axioms: [propext]
+'Turn47S7Le9AndOrder3.siteWt_add_site7' depends on axioms: [propext, Quot.sound]
+'Turn47S7Le9AndOrder3.s7_10_to_s7_12_extension' depends on axioms: [propext, Quot.sound]
+'Turn47S7Le9AndOrder3.s7_12_bell_gluing_to_K' depends on axioms: [propext, Quot.sound]
+'Turn47S7Le9AndOrder3.single_site_projection_floor_s7_le9' depends on axioms: [propext, Quot.sound]
+'Turn47S7Le9AndOrder3.q4_gen_5_le_1_concrete' depends on axioms: [propext]
+'Turn47S7Le9AndOrder3.pure_single_3cycle_le_8' depends on axioms: [propext, Quot.sound]
+'Turn47S7Le9AndOrder3.farkas_infeasible_int' depends on axioms: [propext, Quot.sound]
+'Turn47S7Le9AndOrder3.all_5_order3_farkas_certs_valid' depends on axioms: [propext]
+'Turn47S7Le9AndOrder3.order3_71_class_count' does not depend on any axioms
+'Turn47S7Le9AndOrder3.order3_atlas_from_K_alone' does not depend on any axioms
+'Turn47S7Le9AndOrder3.order3_atlas_with_s6_le_7' does not depend on any axioms

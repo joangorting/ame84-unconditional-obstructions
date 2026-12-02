@@ -1,0 +1,48 @@
+{
+  "ame64_positive_control": {
+    "ame64_Hp_dmin": 4,
+    "ame64_Hp_dual_dmin": 3,
+    "ame64_Jp_dim": 12,
+    "ame64_Jp_dmin": 4,
+    "ame64_s5_7_unique_uB": 10,
+    "ame64_x_stars_found": 8
+  },
+  "ast_audit": {
+    "float_literals": 0,
+    "imports": [
+      "ast",
+      "gzip",
+      "itertools",
+      "json",
+      "os",
+      "sys",
+      "time"
+    ],
+    "true_div_ops": 0
+  },
+  "c5_m1_valid_6site_r2": 0,
+  "c5_m2_h4_A2_orbits": 130,
+  "c5_m2_h4_B_orbits": 776,
+  "c5_m2_lifts": 0,
+  "c5_m2_min_g0": 277,
+  "c5_m2_min_gW": 266,
+  "c5_m2_survivors": 0,
+  "c5_m2_valid_s11_A2": 1950,
+  "c5_m2_valid_s11_B": 20096,
+  "c5_m2_valid_s11_total": 22046,
+  "c5_m2_verified_empty_coset": 21091,
+  "c5_m2_verified_exactz_macwilliams": 6,
+  "c5_m2_verified_exactz_macwilliams_arf": 855,
+  "c5_m2_verified_singleton_anticommuting": 94,
+  "pg3_16_lines": 4369,
+  "pg3_16_sp4_orbits": 18,
+  "sp4_order": 720,
+  "status": "ALL_TURN46_ZEROFLOAT_CHECKS_PASSED",
+  "tamper_controls": {
+    "tamper1_ame64_glued_corrupt_rejected": true,
+    "tamper2_anticomm_pair_rejected": true,
+    "tamper3_macwilliams_cert_rejected": true,
+    "tamper4_arf_evenY_neg_rejected": true
+  },
+  "tamper_controls_passed": 4
+}

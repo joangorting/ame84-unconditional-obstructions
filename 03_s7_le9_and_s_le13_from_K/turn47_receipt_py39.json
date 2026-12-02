@@ -1,0 +1,548 @@
+{
+  "ast_audit": {
+    "ast_div_nodes": 0,
+    "float_literals": 0,
+    "imports": [
+      "ast",
+      "hashlib",
+      "itertools",
+      "json",
+      "math",
+      "os",
+      "sys",
+      "time"
+    ],
+    "sha256": "6250ace65c1212f02e4bed11fee656c12b627977148c74415ea0c1f6ec475a68"
+  },
+  "part1_projector_and_s7_le9_controls": {
+    "ame64_s5_6_positive_control": {
+      "dim_H": 6,
+      "dim_Hprime": 8,
+      "dim_Jprime": 12,
+      "dmin_H": 4,
+      "dmin_Hprime": 4,
+      "dmin_Jprime": 4,
+      "num_2site_B_checked": 10,
+      "size_Jprime": 4096
+    },
+    "non_stabilizer_4qubit_rank4": {
+      "all_255_identities_exact": true,
+      "dim": 16,
+      "min_commuting_triples_per_active_z": 2,
+      "non_stabilizer_pauli_count": 30,
+      "rank": 4,
+      "scale": 25,
+      "sum_Cx_sq": 30000,
+      "support_size": 30
+    },
+    "sharp_boundary_3qubit_rank4": {
+      "commuting_triples": 0,
+      "dim": 8,
+      "rank": 4,
+      "support_size": 1
+    }
+  },
+  "part2_order3_71class_atlas": {
+    "atlas_from_K_alone_no_s6": {
+      "s11": {
+        "closed_pure_local_any3A_of_36": 36,
+        "closed_pure_local_of_44": 42,
+        "closed_single_3cycle_of_21": 15,
+        "closed_total": 57,
+        "open_classes": [
+          [
+            0,
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            0,
+            2,
+            6
+          ],
+          [
+            1,
+            0,
+            5,
+            0
+          ],
+          [
+            1,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            0,
+            2
+          ],
+          [
+            1,
+            3,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            0
+          ]
+        ],
+        "open_total": 14
+      },
+      "s12": {
+        "closed_pure_local_any3A_of_36": 35,
+        "closed_pure_local_of_44": 43,
+        "closed_single_3cycle_of_21": 15,
+        "closed_total": 58,
+        "open_classes": [
+          [
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            0,
+            2
+          ],
+          [
+            1,
+            3,
+            2,
+            0
+          ],
+          [
+            1,
+            5,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            0
+          ]
+        ],
+        "open_total": 13
+      },
+      "s13": {
+        "closed_pure_local_any3A_of_36": 36,
+        "closed_pure_local_of_44": 44,
+        "closed_single_3cycle_of_21": 20,
+        "closed_total": 65,
+        "open_classes": [
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            0
+          ]
+        ],
+        "open_total": 6
+      }
+    },
+    "atlas_with_jg3_s6_le_7": {
+      "s11": {
+        "closed_pure_local_any3A_of_36": 36,
+        "closed_pure_local_of_44": 42,
+        "closed_single_3cycle_of_21": 16,
+        "closed_total": 58,
+        "open_classes": [
+          [
+            0,
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            0,
+            2,
+            6
+          ],
+          [
+            1,
+            0,
+            5,
+            0
+          ],
+          [
+            1,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            0
+          ]
+        ],
+        "open_total": 13
+      },
+      "s12": {
+        "closed_pure_local_any3A_of_36": 35,
+        "closed_pure_local_of_44": 43,
+        "closed_single_3cycle_of_21": 16,
+        "closed_total": 59,
+        "open_classes": [
+          [
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            2,
+            0
+          ],
+          [
+            1,
+            5,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            0
+          ]
+        ],
+        "open_total": 12
+      },
+      "s13": {
+        "closed_pure_local_any3A_of_36": 36,
+        "closed_pure_local_of_44": 44,
+        "closed_single_3cycle_of_21": 20,
+        "closed_total": 65,
+        "open_classes": [
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            2,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            0
+          ]
+        ],
+        "open_total": 6
+      }
+    },
+    "class_1041_h2_d6_orbits": [
+      {
+        "orbit_size": 15,
+        "sols": 0,
+        "v2_good": 6
+      },
+      {
+        "orbit_size": 30,
+        "sols": 0,
+        "v2_good": 6
+      },
+      {
+        "orbit_size": 40,
+        "sols": 0,
+        "v2_good": 0
+      }
+    ],
+    "farkas_certs_verified": {
+      "mixed_0161_d6": {
+        "min_lhs": 0,
+        "rhs": -576
+      },
+      "mixed_0260_d8": {
+        "min_lhs": 0,
+        "rhs": -3072
+      },
+      "q4_herm_n6_d4": {
+        "min_lhs": 0,
+        "rhs": -72
+      },
+      "q4_herm_n7_d4": {
+        "min_lhs": 0,
+        "rhs": -24
+      },
+      "q4_herm_n8_d6": {
+        "min_lhs": 0,
+        "rhs": -384
+      }
+    },
+    "pure_single_3cycle_max_s": 8,
+    "q4_gen_5_commuting_wt5_partners": 0,
+    "q4_gen_7_dim5_A7_eq_0_infeasible_real": true,
+    "q4_gen_7_dim5_coset_counts": [
+      180,
+      180,
+      252,
+      252
+    ],
+    "q4_gen_7_dim5_g2_orbits": 4,
+    "q4_gen_7_dim5_solutions": 0,
+    "sp4_order": 720,
+    "sp4_order3_3A": 40,
+    "sp4_order3_3B": 40,
+    "total_order3_classes": 71
+  },
+  "part3_tamper_controls": {
+    "tamper_controls_passed": 4,
+    "tamper_controls_total": 4
+  },
+  "verdict": "ALL_TURN47_ZEROFLOAT_CHECKS_PASSED"
+}

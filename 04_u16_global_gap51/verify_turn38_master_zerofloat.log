@@ -1,0 +1,95 @@
+{
+  "verdict": "ALL_TURN38_ZEROFLOAT_CHECKS_PASSED",
+  "elapsed_ms": 847,
+  "check_1_d_ge_1_complete": {
+    "ge8_unordered_pairs": 12,
+    "trace_parity_eliminated": 8,
+    "d6_real_bessel_m": 3,
+    "d6_r": 1,
+    "d6_pauli_sum": 24,
+    "d6_max_f": "1",
+    "g1_su3_2x4_rank": 8,
+    "g1_r_plus": 2,
+    "g1_real_bessel_bound": 32,
+    "g2_2p2_sign_solutions": 4,
+    "g2_real_bessel_bound": 24,
+    "global_d_ge_1_min_ncup": 23
+  },
+  "check_2_d0_vanishing_block_unitarity_55": {
+    "a9_trace_sols": [
+      [
+        0,
+        0
+      ]
+    ],
+    "a7_nonzero_trace_sols": [
+      [
+        -2,
+        2
+      ],
+      [
+        2,
+        -2
+      ]
+    ],
+    "ge11_ordered_d0_total": 18,
+    "ge11_ordered_d0_open": 0,
+    "b9_concrete_exact_checks": {
+      "7_9": {
+        "sum_comb": "14",
+        "max_comb": "1/2",
+        "n_cup_std_frame": 32
+      },
+      "3_9_M2xI2": {
+        "sum_comb": "14",
+        "max_comb": "1/2",
+        "n_cup_std_frame": 44
+      },
+      "3_9_C4": {
+        "sum_comb": "12",
+        "max_comb": "1/2",
+        "n_cup_std_frame": 56
+      },
+      "2_9": {
+        "sum_comb": "186/17",
+        "max_comb": "25/68",
+        "n_cup_std_frame": 56
+      },
+      "1_9": {
+        "sum_comb": "2482858/181875",
+        "max_comb": "98/197",
+        "n_cup_std_frame": 56
+      }
+    },
+    "a7_concrete_exact_checks": {
+      "7_9_c1": {
+        "c": "1",
+        "sA": "8",
+        "sB": "6",
+        "proved_ncup_lb": 32
+      },
+      "7_4_c35": {
+        "c": "3/5",
+        "sA": "136/25",
+        "sB": "6",
+        "proved_ncup_lb": 28
+      },
+      "7_5_c0": {
+        "c": "0",
+        "sA": "4",
+        "sB": "6",
+        "proved_ncup_lb": 24
+      }
+    },
+    "five_five_canonical_orbits": 5,
+    "five_five_all_ge32": true
+  },
+  "check_3_global_band_and_controls": {
+    "min_v_H1": 53,
+    "min_v_22": 52,
+    "global_forbidden_band": "[31..45] U [47..51]",
+    "tamper_control_1_unconstrained_tp_sols": 14,
+    "tamper_control_2_E25_at_1_20_is_negative": "-739/8000",
+    "ast_zero_float_clean": true
+  }
+}

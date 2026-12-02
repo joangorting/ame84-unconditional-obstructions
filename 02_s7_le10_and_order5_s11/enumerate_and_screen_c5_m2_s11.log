@@ -1,0 +1,9 @@
+Enumerated 130 Case A2 + 776 Case B = 906 H_4 orbits (Case A1 6-site valid = 0) in 0.16s
+  progress B 200: total_valid=7016, empty=6161, sing=60, esc=795 (16.8s)
+  progress B 400: total_valid=12092, empty=11226, sing=67, esc=799 (27.3s)
+  progress B 600: total_valid=17236, empty=16338, sing=82, esc=816 (37.9s)
+DONE in 47.81s! total_valid=22046
+  Case A2 stats: {'EMPTY_COSET': 1160, 'ESCAPE': 750, 'SINGLETON': 40}
+  Case B  stats: {'EMPTY_COSET': 19931, 'ESCAPE': 111, 'SINGLETON': 54}
+  TOTAL: EMPTY_COSET=21091, SINGLETON=94, ESCAPE=861
+Saved /Users/projectfrits/math-lab-gemini/work/jg2-s7-le10-and-all12-order5-s11-closure/c5_m2_s11_classification_and_escapes.json.gz

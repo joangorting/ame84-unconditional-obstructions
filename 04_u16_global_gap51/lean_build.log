@@ -1,0 +1,10 @@
+'Anton1444GlobalGap51.real_bessel_block_projection_bound' depends on axioms: [propext, Quot.sound]
+'Anton1444GlobalGap51.d_ge_1_trace_parity_all_eight_impossible' depends on axioms: [propext]
+'Anton1444GlobalGap51.complete_d_ge_1_goursat_table_ge23' depends on axioms: [propext]
+'Anton1444GlobalGap51.partial_trace_vanishing_a9_and_a7' does not depend on any axioms
+'Anton1444GlobalGap51.unified_b9_concavity_excess_pos' depends on axioms: [propext, Quot.sound]
+'Anton1444GlobalGap51.unified_b9_and_a7_block_unitarity_bounds' depends on axioms: [propext, Quot.sound]
+'Anton1444GlobalGap51.five_five_all_5_orbits_real_bessel_ge32' depends on axioms: [propext]
+'Anton1444GlobalGap51.d0_all_18_ordered_ge11_pairs_closed' depends on axioms: [propext]
+'Anton1444GlobalGap51.low_H_visibility_floor_52_53' depends on axioms: [propext, Quot.sound]
+'Anton1444GlobalGap51.global_u16_forbidden_band_31_45_and_47_51' depends on axioms: [propext, Quot.sound]

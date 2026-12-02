@@ -1,0 +1,9 @@
+'Turn46S7Le10AndOrder5.omega8_xor_left' depends on axioms: [propext]
+'Turn46S7Le10AndOrder5.siteWt_add_site7' depends on axioms: [propext, Quot.sound]
+'Turn46S7Le10AndOrder5.s7_11_to_s7_12_extension' depends on axioms: [propext, Quot.sound]
+'Turn46S7Le10AndOrder5.s7_12_bell_gluing_to_K' depends on axioms: [propext, Quot.sound]
+'Turn46S7Le10AndOrder5.bellGlue_bijection_with_H'_prod_F7' depends on axioms: [propext, Quot.sound]
+'Turn46S7Le10AndOrder5.exists_nonzero_of_sum_sq_pos' depends on axioms: [propext, Quot.sound]
+'Turn46S7Le10AndOrder5.single_site_projection_floor_and_corollaries' depends on axioms: [propext, Quot.sound]
+'Turn46S7Le10AndOrder5.k1_excluded_at_s11_by_s7' depends on axioms: [propext, Quot.sound]
+'Turn46S7Le10AndOrder5.turn46_accounting' does not depend on any axioms

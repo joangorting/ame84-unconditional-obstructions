@@ -1,0 +1,9 @@
+Sp(4,2) order histogram: [(1, 1), (2, 75), (3, 80), (4, 180), (5, 144), (6, 240)]
+Sp(4,2) order-5 classes: [{'size': 144, 'rep': [2, 5, 10, 14], 'fixed_nz': 0}]
+Sp(4,2) order-3 classes: [{'size': 40, 'rep': [1, 2, 8, 12], 'fixed_nz': 3}, {'size': 40, 'rep': [2, 3, 8, 12], 'fixed_nz': 0}]
+Good line orbits in V_3^*: [((0, 0, 1, 2), 120), ((0, 1, 0, 2), 90), ((0, 1, 2, 4), 360)]
+(2,0) orbits: 13, total good 2-dim H_3 in V_3: 3720
+(2,2) valid orbits: 0/13 (all 13 weight<=4 witnesses recorded)
+(2,1) H_9 orbits: 27 (total pairs 19440): 22 EMPTY_COSET + 5 ANTICOMMUTING_SINGLETONS
+(1,1) orbits: 60 (total pairs 38880)
+Wrote /Users/projectfrits/math-lab-gemini/work/jg2-unconditional-c7-s10-and-prime-sym-stabilizer-bounds/c7_all_orbits_and_h9_witnesses.json in 0.73s

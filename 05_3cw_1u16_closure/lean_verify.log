@@ -1,0 +1,24 @@
+=== TOKEN SCAN (CODE ONLY) ===
+TOKEN_SCAN_CLEAN
+=== LEAN BUILD ===
+'Anton1444ThreeCWOneU16.canonical_three_seeds_mds_css_d3_v4_s3' depends on axioms: [propext]
+'Anton1444ThreeCWOneU16.mds_d3_pair_uniqueness' depends on axioms: [propext, Quot.sound]
+'Anton1444ThreeCWOneU16.mds_d3_weight3_uniqueness' depends on axioms: [propext, Quot.sound]
+'Anton1444ThreeCWOneU16.ctrl_u4_right_shift_identity' does not depend on any axioms
+'Anton1444ThreeCWOneU16.symplectic_v30_v46_h14_v58_v66_counts' depends on axioms: [propext]
+'Anton1444ThreeCWOneU16.turn39_exact_receipt_closure_accounting' depends on axioms: [propext, Quot.sound]
+'Anton1444ThreeCWOneU16.no_three_controlled_u4_plus_one_u16' does not depend on any axioms
+'Anton1444ThreeCWOneU16.non_ctrl_u4_forces_h_le_4_and_v_ge_52' depends on axioms: [propext, Quot.sound]
+'Anton1444ThreeCWOneU16.ame84_split_state_requires_two_gates_v_ge_52_and_h_le_4' depends on axioms: [propext,
+ Quot.sound]
+LEAN_EXIT=0
+=== LEANCHECKER --FRESH ===
+LEANCHECKER_EXIT=0
+=== MISSING MOD CHECK ===
+uncaught exception: Could not find any oleans for: NonExistentModuleTurn39
+MISSING_MOD_EXIT=1
+=== NEG CONTROL ===
+NegControlThreeCWOneU16.lean:11:2: error: Tactic `decide` proved that the proposition
+  Anton1444ThreeCWOneU16.isMDS4 Anton1444ThreeCWOneU16.I4 = true
+is false
+NEG_CTRL_EXIT=1

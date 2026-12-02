@@ -1,0 +1,12 @@
+[1/73] 20_00: EXACTZ_MACWILLIAMS (ncov=2359, g0=994, min_gW=986, nnz_u=4096)
+[9/73] 20_08: EXACTZ_MACWILLIAMS_ARF (ncov=2583, margin=2.6250, scale=100, g0=364, min_gW=252, nnz_u=1513, nnz_y=2030)
+[14/73] 11_00: EXACTZ_MACWILLIAMS_ARF (ncov=2275, margin=10.0000, scale=100, g0=1028, min_gW=936, nnz_u=1818, nnz_y=2103)
+[15/73] 11_01: EXACTZ_MACWILLIAMS_ARF (ncov=2275, margin=10.0000, scale=100, g0=998, min_gW=936, nnz_u=1818, nnz_y=2107)
+[20/73] 11_06: EXACTZ_MACWILLIAMS_ARF (ncov=2275, margin=10.0000, scale=100, g0=1004, min_gW=938, nnz_u=1817, nnz_y=2113)
+[30/73] 11_16: EXACTZ_MACWILLIAMS (ncov=2471, g0=980, min_gW=972, nnz_u=4096)
+[45/73] 11_31: EXACTZ_MACWILLIAMS (ncov=2464, g0=1008, min_gW=976, nnz_u=4096)
+[58/73] 11_44: EXACTZ_MACWILLIAMS_ARF (ncov=2275, margin=10.0000, scale=100, g0=1027, min_gW=931, nnz_u=1818, nnz_y=2114)
+[60/73] 11_46: EXACTZ_MACWILLIAMS (ncov=2450, g0=973, min_gW=977, nnz_u=4096)
+[64/73] 11_50: EXACTZ_MACWILLIAMS_ARF (ncov=2275, margin=10.0000, scale=100, g0=1024, min_gW=942, nnz_u=1819, nnz_y=2112)
+[71/73] 11_57: EXACTZ_MACWILLIAMS_ARF (ncov=2275, margin=10.0000, scale=100, g0=1008, min_gW=942, nnz_u=1820, nnz_y=2116)
+DONE! Certified ALL 73/73 C_7 s=10 Branch-2 orbits in exact Z (66 pure MacWilliams + 7 MacWilliams+Arf) in 49.62s -> /Users/projectfrits/math-lab-gemini/work/jg2-unconditional-c7-s10-and-prime-sym-stabilizer-bounds/c7_s10_all73_exactz_certs.json.gz

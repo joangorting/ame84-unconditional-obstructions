@@ -1,0 +1,19 @@
+SEED lam2   (gens=60, orbs=30, rep_triples=39462, wt_triples=41706304):
+  S3 collapse (sites 0,1,2): v58=(0,0,0) v66=(0,0,0) | c1_F20_fail=0
+  c=0 (3-Cl+U3):       rep=39462 (wt=41706304) | M1=38184(<=29:29563) M2=1266 M3=12 | maxR=75 SURV=0
+  c=1 (1-CP+2-Cl+U3):  rep=30841 (wt=29302560) | M1=30841(<=29:30841) M2=0 M3=0 | maxR=24 SURV=0
+  c=2 (2-CP+1-Cl+U3):  rep=896 (wt=962880) | M1=896(<=29:896) M2=0 M3=0 | maxR=15 SURV=0
+  c=3 (3-CP+U3):       rep=0 (wt=0) | M1=0(<=29:0) M2=0 M3=0 | maxR=0 SURV=0
+SEED M_Jord (gens=54, orbs=53, rep_triples=107668, wt_triples=46921728):
+  S3 collapse (sites 0,1,2): v58=(0,0,0) v66=(0,0,0) | c1_F20_fail=0
+  c=0 (3-Cl+U3):       rep=107668 (wt=46921728) | M1=105074(<=29:80225) M2=2268 M3=326 | maxR=75 SURV=0
+  c=1 (1-CP+2-Cl+U3):  rep=144756 (wt=44340480) | M1=144756(<=29:144668) M2=0 M3=0 | maxR=31 SURV=0
+  c=2 (2-CP+1-Cl+U3):  rep=20704 (wt=5829120) | M1=20704(<=29:20704) M2=0 M3=0 | maxR=20 SURV=0
+  c=3 (3-CP+U3):       rep=1160 (wt=215040) | M1=1160(<=29:1160) M2=0 M3=0 | maxR=10 SURV=0
+SEED lam6   (gens=128, orbs=5, rep_triples=225572, wt_triples=216468480):
+  S3 collapse (sites 0,1,2): v58=(0,0,0) v66=(0,0,0) | c1_F20_fail=0
+  c=0 (3-Cl+U3):       rep=225572 (wt=216468480) | M1=184864(<=29:69008) M2=40708 M3=0 | maxR=75 SURV=0
+  c=1 (1-CP+2-Cl+U3):  rep=807960 (wt=531705600) | M1=807960(<=29:792648) M2=0 M3=0 | maxR=31 SURV=0
+  c=2 (2-CP+1-Cl+U3):  rep=32064 (wt=52876800) | M1=32064(<=29:32064) M2=0 M3=0 | maxR=12 SURV=0
+  c=3 (3-CP+U3):       rep=384 (wt=7833600) | M1=384(<=29:384) M2=0 M3=0 | maxR=21 SURV=0
+Wrote deterministic zero-float JSON receipt to exact_3cw_1u16_receipt.json

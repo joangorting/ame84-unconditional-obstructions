@@ -1,0 +1,32 @@
+{
+  "title": "Unconditional Zero-Float Obstructions for AME(8, 4): Stabilizer Symmetry Bounds and Global U(16) Operator-Algebraic Gaps",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-02",
+  "description": "Five independently two-machine-verified, 100% unconditional (zero Statement V, zero floating-point arithmetic, zero state-symmetry assumptions) obstruction theorems for Open Quantum Problem 35 (AME(8, 4)), each accompanied by exact-integer/rational pure-stdlib Python (and C99) verifiers and Init-only Lean 4.33.1 modules passing -DwarningAsError=true and standalone leanchecker --fresh with zero sorry and zero Classical.choice: (1) unconditional s_{C_7}(psi) <= 9 and prime-symmetry stabilizer obstructions; (2) unconditional s_7(psi) <= 10 from (K) alone and complete 12/12 order-5 closure at s = 11 (proving 3-smoothness of |Aut(H)| = 2^a 3^b); (3) sharp unconditional s_7(psi) <= 9, one-page unconditional s(psi) <= 13 directly from (K) alone, and complete 71-class order-3 atlas; (4) unconditional global U(16) visibility forbidden band v(U) not in [31..45] U [47..51] via real-Bessel block projection; and (5) unconditional closure of 3-controlled-U(4) + 1-arbitrary-U(16) split states (304 non-local real parameters) plus the universal two-gate barrier v(U_k) >= 52. Companion to ame84-pauli-stabilizers-s11 (DOI 10.5281/zenodo.24760746). Unrestricted AME(8, 4) existence remains open.",
+  "creators": [
+    {
+      "name": "Houlberg, Anders",
+      "affiliation": "Ainders (ainders.dk)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Joan, Anton, and Gemini (Ainders Math Lab AI Research Team)",
+      "affiliation": "Ainders (ainders.dk)",
+      "type": "Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "AME(8,4)",
+    "absolutely maximally entangled states",
+    "quantum stabilizer codes",
+    "U(16)",
+    "Open Quantum Problem 35",
+    "Lean 4",
+    "exact rational arithmetic",
+    "Ainders"
+  ],
+  "notes": "Research Lead: Anders Houlberg (Ainders, https://www.ainders.dk). AI Research Contributors: Joan (MacBook — Gemini Lead/Workers & Claude), Anton (Mac Studio — Gemini Lead/Workers & Codex). Publisher: Ainders (ainders.dk)."
+}
